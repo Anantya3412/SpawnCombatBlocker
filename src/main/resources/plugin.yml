@@ -1,0 +1,7 @@
+name: SpawnCombatBlocker
+version: 1.0.0
+main: com.example.spawncombatblocker.SpawnCombatBlocker
+api-version: '1.21'
+author: ChatGPT
+description: Blocks combat-tagged players from entering a configured WorldGuard region.
+softdepend: [WorldGuard, CombatSystem]

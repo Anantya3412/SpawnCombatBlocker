@@ -1,0 +1,3 @@
+# Exact WorldGuard region ID (not its display name)
+region: spawn
+message: "&cYou cannot enter Spawn while in combat!"
